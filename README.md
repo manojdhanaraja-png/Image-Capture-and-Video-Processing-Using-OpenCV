@@ -43,11 +43,8 @@ Resize the frame and rotate it using OpenCV functions, then display the processe
 ## 💻 Program
 
 ### Developed By:
-**Name:** ____________________________  
-
-### Register No:
-____________________________  
-
+Name: Manoj R
+Register No: 212225040225
 ---
 
 ## Output
